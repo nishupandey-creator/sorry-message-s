@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Message 💌</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Phone container */
+.phone {
+    width: 350px;
+    height: 600px;
+    background: #111;
+    border-radius: 30px;
+    padding: 10px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Chat screen */
+.chat {
+    background: #ece5dd;
+    flex: 1;
+    border-radius: 20px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    overflow-y: auto;
+}
+
+.chat::-webkit-scrollbar {
+    width: 6px;
+}
+
+.chat::-webkit-scrollbar-thumb {
+    background: rgba(0,0,0,0.2);
+    border-radius: 3px;
+}
+
+.sender {
+    font-size: 12px;
+    color: gray;
+    margin-bottom: 10px;
+}
+
+.bubble {
+    background: white;
+    padding: 12px;
+    border-radius: 10px;
+    width: fit-content;
+    max-width: 90%;
+    margin-bottom: 15px;
+    word-wrap: break-word;
+    line-height: 1.5;
+}
+
+.open-btn {
+    width: 100%;
+    padding: 12px;
+    background: #25d366;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* Reveal page */
+.reveal {
+    display: none;
+    color: white;
+    text-align: center;
+    height: 100%;
+    overflow-y: auto;
+}
+
+.card {
+    background: rgba(255,255,255,0.2);
+    padding: 20px;
+    border-radius: 20px;
+    font-size: 15px;
+    line-height: 1.6;
+    text-align: left;
+    max-height: 100%;
+    overflow-y: auto;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="phone" id="page1">
+    <div class="chat">
+        <p class="sender">New message 💬</p>
+        <div class="bubble">
+            HI BABY!!!<3..<br>
+            I made something for you…<br>
+            please open it 🥺
+        </div>
+        <button class="open-btn" onclick="openMessage()">Open Message 💌</button>
+    </div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="phone reveal" id="page2">
+    <div class="card">
+        ik ki tum abhi theek mood mein nhi ho,<br>
+        and I'll wait till you are alright.<br><br>
+
+        but haa ye bhi yaad rkhna ki<br>
+        I'm always there for you sir,<br>
+        no matter what.<br><br>
+
+        so feel free to reach me out.<br>
+        and yup I'll give you some space as of now.<br><br>
+
+        but haa jab tumhe accha lage<br>
+        please reach out to me.<br>
+        literally I wait for your texts.<br><br>
+
+        so please do so naa,<br>
+        I'll wait — jab accha lage aur man kre tab hi.<br>
+        not forcing you.<br><br>
+
+        <strong>aur haa apna dhyan rkho,<br>
+        aur stress aur tension kam lo baby.<br>
+        sab kuch accha ho jayega.</strong><br><br>
+
+        <button class="open-btn" onclick="openPage3()">Next ➡️</button>
+    </div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="phone reveal" id="page3">
+    <div class="card">
+        <strong>rest assured aur apna dhyan rkho baba…</strong><br><br>
+        <strong>ek hi baat bolungi:</strong><br><br>
+        <em>"GOOD THINGS TAKE TIME"</em> ❤️
+    </div>
+</div>
+
+<script>
+function openMessage() {
+    document.getElementById("page1").style.display = "none";
+    document.getElementById("page2").style.display = "block";
+}
+
+function openPage3() {
+    document.getElementById("page2").style.display = "none";
+    document.getElementById("page3").style.display = "block";
+}
+</script>
+
+</body>
+</html>
